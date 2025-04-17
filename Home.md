@@ -46,5 +46,51 @@ Explicación de carpetas y archivos importantes:
 - Normalización de variables numéricas
 - Codificación de variables categóricas
 
+# 🔍 Análisis Exploratorio
+
+Se realizaron análisis visuales y estadísticos para descubrir patrones relevantes.
+
+## 📈 Visualizaciones destacadas
+
+- Distribución de promedios
+- Relación entre asistencia y éxito académico
+- Correlación entre variables numéricas
+
+## 📌 Hallazgos clave
+
+- Los estudiantes con asistencia menor al 70% tienen alta probabilidad de abandono.
+- La variable más correlacionada con el rendimiento académico es el tiempo de estudio.
+
+# 🧠 Modelado y Machine Learning
+
+Se utilizaron modelos supervisados para predecir el abandono escolar:
+
+## 🛠 Modelos utilizados
+
+- Regresión Logística
+- Árboles de Decisión
+- Random Forest
+- Red Neuronal (Keras)
+
+## 📊 Métricas evaluadas
+
+| Modelo           | Accuracy | Precision | Recall |
+|------------------|---------:|----------:|-------:|
+| Random Forest     | 0.87     | 0.85      | 0.88   |
+| Red Neuronal      | 0.89     | 0.86      | 0.90   |
+
+# 🚀 Despliegue y Producción
+
+## 💡 Opciones consideradas
+
+- Modelo exportado como `.pkl` usando `joblib`
+- API Flask para servir predicciones
+- Dashboard en Streamlit para visualización
+
+## 🌐 Instrucciones
+
+1. Instala dependencias:
+```bash
+pip install -r requirements.txt
 
 
